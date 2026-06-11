@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="APE — Accessible Parent Education Portal. Simple, structured support for parents and caregivers seeking autism-related guidance, tools, and resources.">
+  <link rel="stylesheet" href="styles.css">
+  <title>APE — Accessible Parent Education</title>
+</head>
+<body>
+
+  <!-- Disclaimer bar -->
+  <div class="disclaimer-bar" role="note">
+    <strong>Educational use only.</strong>
+    This website does not provide diagnosis, treatment, or medical advice.
+    Families should contact qualified professionals for individual concerns.
+  </div>
+
+  <!-- ── Navbar ── -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="navbar-brand" aria-label="APE — Accessible Parent Education home">
+        <span class="logo-badge">APE</span>
+        <span class="logo-text">Accessible Parent Education</span>
+      </a>
+
+      <ul class="navbar-links" role="list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="navbar-right">
+        <a href="#notice" class="btn-nav-notice">Important Notice</a>
+        <button class="navbar-hamburger" id="nav-hamburger"
+                aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile nav drawer -->
+    <nav class="navbar-mobile" id="nav-mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="tools.html">Tools</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#notice" class="notice-mobile">Important Notice</a>
+    </nav>
+  </header>
+
+  <!-- ── Accessibility Toolbar ── -->
+  <aside id="a11y-toolbar" aria-label="Accessibility controls">
+    <button id="a11y-font-up"   aria-label="Increase font size">A+</button>
+    <button id="a11y-font-down" aria-label="Decrease font size">A−</button>
+    <button id="a11y-contrast"  aria-label="Toggle high contrast">HC</button>
+    <button id="a11y-motion"    aria-label="Reduce motion">RM</button>
+    <button id="a11y-reset"     aria-label="Reset accessibility settings">↺</button>
+  </aside>
+
+  <main>
+
+    <!-- ── Hero ── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="hero-pill">Parent support · Accessibility · Education</span>
+          <h1 class="hero-title" id="hero-heading">
+            Accessible<br>
+            <span>Parent Education</span><br>
+            Portal
+          </h1>
+          <p class="hero-subtitle">
+            Simple, structured support for parents and caregivers seeking
+            autism-related guidance, tools, and resources.
+          </p>
+          <div class="hero-actions">
+            <a href="resources.html" class="btn btn-primary">Explore Resources</a>
+            <a href="tools.html"     class="btn btn-outline">Open Parent Tools</a>
+          </div>
+          <div class="hero-trust" aria-label="Portal features">
+            <span class="trust-item">No account required</span>
+            <span class="trust-item">Mobile friendly</span>
+            <span class="trust-item">Accessibility controls</span>
+          </div>
+        </div>
+        <div class="hero-image-col" aria-hidden="true">
+          <img src="img/hj.png" alt="" class="hero-img" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Quick Access Panel ── -->
+    <section class="section section-white" aria-labelledby="quick-heading">
+      <div class="section-wide">
+        <div class="quick-panel">
+          <h2 class="quick-panel-title" id="quick-heading">What do you need today?</h2>
+          <p class="quick-panel-sub">Jump directly to the area most relevant to you right now.</p>
+          <div class="quick-grid" role="list">
+
+            <a href="resources.html#new-parents" class="quick-item" role="listitem">
+              <img src="img/lamp.png" alt="" class="quick-icon" aria-hidden="true">
+              <div>
+                <div class="quick-label">I am new to autism</div>
+                <div class="quick-desc">Start here — foundational guidance for families early in their journey.</div>
+              </div>
+            </a>
+
+            <a href="tools.html#routine" class="quick-item" role="listitem">
+              <img src="img/cloud.png" alt="" class="quick-icon" aria-hidden="true">
+              <div>
+                <div class="quick-label">I need daily routine support</div>
+                <div class="quick-desc">Visual routine planner and structure strategies for daily life.</div>
+              </div>
+            </a>
+
+            <a href="resources.html#communication" class="quick-item" role="listitem">
+              <img src="img/hand.png" alt="" class="quick-icon" aria-hidden="true">
+              <div>
+                <div class="quick-label">I want communication strategies</div>
+                <div class="quick-desc">Evidence-informed approaches including AAC and visual supports.</div>
+              </div>
+            </a>
+
+            <a href="tools.html#school-prep" class="quick-item" role="listitem">
+              <img src="img/user.png" alt="" class="quick-icon" aria-hidden="true">
+              <div>
+                <div class="quick-label">I am preparing for school support</div>
+                <div class="quick-desc">Checklists and guidance for school meetings and IEP preparation.</div>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Guided Journey ── -->
+    <section class="section section-alt" aria-labelledby="journey-heading">
+      <div class="section-wide">
+        <div class="section-header">
+          <h2 class="section-title" id="journey-heading">Your Learning Journey</h2>
+          <p class="section-subtitle">
+            Five structured steps to help you understand, support, and advocate for your child.
+            Mark each step as you go — your progress is saved in your browser.
+          </p>
+        </div>
+
+        <div class="journey-progress-wrap" role="status" aria-live="polite">
+          <div class="journey-progress-label">Learning progress</div>
+          <div class="progress-bar-track" aria-hidden="true">
+            <div class="progress-bar-fill" id="journey-progress-fill"></div>
+          </div>
+          <div class="progress-count" id="journey-progress-count">0 / 5 steps completed</div>
+        </div>
+
+        <div class="journey-grid" id="journey-grid" aria-label="Journey steps">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Resource Library ── -->
+    <section class="section section-white" aria-labelledby="resources-heading" id="resources">
+      <div class="section-wide">
+        <div class="section-header">
+          <h2 class="section-title" id="resources-heading">Resource Library</h2>
+          <p class="section-subtitle">
+            Educational articles on autism, communication, routines, sensory support,
+            school preparation, and professional guidance.
+            Click any card to read in full.
+          </p>
+        </div>
+
+        <div class="resource-controls">
+          <input
+            type="search"
+            id="resource-search"
+            class="resource-search"
+            placeholder="Search resources…"
+            aria-label="Search resources"
+            autocomplete="off">
+        </div>
+
+        <div class="filter-pills" id="resource-filters" role="group" aria-label="Filter by category">
+          <!-- Rendered by script.js -->
+        </div>
+
+        <div class="resource-grid" id="resource-grid" aria-label="Resource cards">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Parent Tools ── -->
+    <section class="section section-alt" aria-labelledby="tools-heading" id="tools">
+      <div class="section-wide">
+        <div class="section-header">
+          <h2 class="section-title" id="tools-heading">Parent Tools</h2>
+          <p class="section-subtitle">
+            Practical, printable-style tools to help you organise, prepare, and communicate.
+            Checklist progress is saved in your browser.
+          </p>
+        </div>
+
+        <div class="tools-grid">
+
+          <!-- Tool 1: School / Professional Meeting Checklist -->
+          <div class="tool-block" id="school-prep">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/lamp.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Before Speaking with a Teacher or Professional
+              </h3>
+              <p class="tool-block-desc">
+                Use this checklist to prepare before any school meeting, professional consultation,
+                or review. Tick each item as you prepare.
+              </p>
+            </div>
+            <ul class="checklist" id="checklist-school" aria-label="School meeting preparation checklist">
+              <li><input type="checkbox" aria-label="Write down your child's current strengths"><span>Write down your child's current strengths and positive behaviours</span></li>
+              <li><input type="checkbox" aria-label="List main concerns and questions"><span>List your main concerns or questions before the meeting</span></li>
+              <li><input type="checkbox" aria-label="Bring previous reports"><span>Bring any previous reports, assessments, or letters</span></li>
+              <li><input type="checkbox" aria-label="Note communication preferences"><span>Note your child's communication preferences and strategies that work</span></li>
+              <li><input type="checkbox" aria-label="Describe what works at home"><span>Describe what works well at home that the school could try</span></li>
+              <li><input type="checkbox" aria-label="List sensory needs"><span>List any sensory needs or known triggers to share with the team</span></li>
+              <li><input type="checkbox" aria-label="Ask about autism experience"><span>Ask about the professional's or school's experience supporting autistic children</span></li>
+              <li><input type="checkbox" aria-label="Request written follow-up"><span>Request written notes or a follow-up summary after the meeting</span></li>
+            </ul>
+          </div>
+
+          <!-- Tool 2: Daily Routine Planner -->
+          <div class="tool-block" id="routine">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/cloud.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Daily Routine Planner — Sample Template
+              </h3>
+              <p class="tool-block-desc">
+                A sample structured daily schedule. Adapt this to your child's needs.
+                Consistency helps reduce anxiety and supports transitions.
+              </p>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="routine-table" aria-label="Sample daily routine">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                    <th>Support notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="time-cell">7:00 AM</td><td>Wake up &amp; morning hygiene</td><td>Use a visual step-by-step chart if needed</td></tr>
+                  <tr><td class="time-cell">7:30 AM</td><td>Breakfast</td><td>Consistent foods — avoid sudden changes</td></tr>
+                  <tr><td class="time-cell">8:00 AM</td><td>School preparation</td><td>Visual schedule on the door; give 10-min warning</td></tr>
+                  <tr><td class="time-cell">3:30 PM</td><td>Arrival home + decompression</td><td>Quiet time: 15–20 minutes before any demands</td></tr>
+                  <tr><td class="time-cell">4:00 PM</td><td>Snack &amp; free-choice activity</td><td>Child-led — preferred activity reduces stress</td></tr>
+                  <tr><td class="time-cell">5:00 PM</td><td>Homework / learning</td><td>Short sessions with planned breaks (e.g. 15 + 5)</td></tr>
+                  <tr><td class="time-cell">6:00 PM</td><td>Dinner</td><td>Consistent routine, same seating where possible</td></tr>
+                  <tr><td class="time-cell">7:00 PM</td><td>Bath / hygiene</td><td>Same sequence each night; use pictures if needed</td></tr>
+                  <tr><td class="time-cell">7:30 PM</td><td>Wind-down activities</td><td>Calm, low-stimulation: books, quiet play, music</td></tr>
+                  <tr><td class="time-cell">8:00 PM</td><td>Bedtime</td><td>Consistent sleep routine every night</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tool 3: Communication Support Prompts -->
+          <div class="tool-block">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/hand.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Communication Support Prompts
+              </h3>
+              <p class="tool-block-desc">
+                Simple language prompts and structures to support communication with your child.
+                These can be used verbally or as visual cue cards.
+              </p>
+            </div>
+            <div class="prompt-grid" aria-label="Communication prompts">
+              <div class="prompt-card"><span class="prompt-label">Pointing / Requesting</span>"Show me / Point to ___"</div>
+              <div class="prompt-card"><span class="prompt-label">First-Then Structure</span>"First ___, then ___" (e.g. First shoes, then playground)</div>
+              <div class="prompt-card"><span class="prompt-label">Sentence Starter</span>"I need ___" — a simple phrase to initiate requests</div>
+              <div class="prompt-card"><span class="prompt-label">AAC Key Words</span>"More" / "All done" — high-frequency vocabulary</div>
+              <div class="prompt-card"><span class="prompt-label">Regulation Support</span>"Take a break" — validating the need to step away</div>
+              <div class="prompt-card"><span class="prompt-label">Open Prompt</span>"What do you need?" — allow processing time after asking</div>
+              <div class="prompt-card"><span class="prompt-label">Structured Choice</span>"Do you want A or B?" — reduces open-ended demand</div>
+              <div class="prompt-card"><span class="prompt-label">Routine Anchor</span>"Let's check our schedule" — redirects to visual routine</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Responsible Use Notice ── -->
+    <section class="section section-white" aria-labelledby="notice-heading" id="notice">
+      <div class="section-narrow">
+        <div class="notice-box" role="note">
+          <div class="notice-box-icon" aria-hidden="true">📋</div>
+          <h2 class="notice-box-title" id="notice-heading">Responsible Use Notice</h2>
+          <p>
+            This portal provides general educational information and practical organisational tools
+            for parents and caregivers. It is <strong>not</strong> a diagnostic, medical, or therapy service.
+          </p>
+          <p>
+            Content on this site is for general educational support only. It does not constitute
+            professional advice. If you have concerns about your child's development or wellbeing,
+            please contact a qualified healthcare professional, psychologist, or specialist in your area.
+          </p>
+          <p>
+            No data you enter (checklists, preferences) leaves your device — everything is stored
+            locally in your browser only.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ── -->
+    <section class="section section-alt" aria-labelledby="faq-heading">
+      <div class="section-narrow">
+        <div class="section-header" style="text-align:center;">
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Common questions about autism and how this portal can help.</p>
+        </div>
+
+        <div class="faq-list" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              What is autism spectrum disorder?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Autism Spectrum Disorder (ASD) is a neurodevelopmental condition involving differences
+              in social communication, sensory processing, and behaviour. The word "spectrum" reflects
+              the wide range of ways autism presents — no two autistic people are the same. ASD is
+              considered a lifelong condition, and support needs vary greatly between individuals.
+              According to the CDC, approximately 1 in 36 children has been identified with ASD.
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              How can this portal help me as a parent?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              APE offers structured educational articles, practical tools (checklists, routine planners,
+              communication prompts), and a guided five-step learning journey. Everything is designed
+              to be simple, jargon-free, and accessible on any device — no account or login required.
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Can this portal diagnose my child?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              No. This portal does not provide diagnosis, clinical assessment, or medical advice.
+              If you have concerns about your child's development, please speak with a paediatrician
+              or developmental specialist. Formal diagnosis requires a qualified professional.
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Is the content on this site free?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Yes. All educational content, tools, and resources on APE are free to access.
+              There is no registration, paywall, or subscription.
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Where does my checklist and progress data go?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              All data you enter — checklist ticks, journey progress, accessibility preferences —
+              is stored only in your browser's localStorage. Nothing is sent to any server.
+              Clearing your browser data will reset your progress.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── About ── -->
+    <section class="section section-white" aria-labelledby="about-heading" id="about">
+      <div class="section-wide">
+        <div class="section-header">
+          <h2 class="section-title" id="about-heading">About This Portal</h2>
+          <p class="section-subtitle">
+            APE was built as a public-impact educational project demonstrating accessible,
+            low-barrier web design for caregivers.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🎯</div>
+            <h3 class="about-card-title">Purpose</h3>
+            <p class="about-card-text">
+              To provide freely accessible, responsible educational support for parents and caregivers
+              navigating autism-related guidance — without clinical claims, fake testimonials, or
+              barriers to access.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">♿</div>
+            <h3 class="about-card-title">Accessibility</h3>
+            <p class="about-card-text">
+              Built with an on-page accessibility toolbar (font size, high contrast, reduced motion),
+              semantic HTML5, ARIA labels, keyboard navigation, and mobile-first responsive layout.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🌍</div>
+            <h3 class="about-card-title">Public-Impact Design</h3>
+            <p class="about-card-text">
+              Designed around digital inclusion principles: no account required, no ads,
+              offline-capable preferences, clear responsible-use messaging, and respectful,
+              non-stigmatising language throughout.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🛠️</div>
+            <h3 class="about-card-title">Technology</h3>
+            <p class="about-card-text">
+              Built entirely with vanilla HTML, CSS, and JavaScript. No frameworks, no build tools,
+              no backend. Fully deployable as static files. CSS custom properties and localStorage
+              power the personalisation features.
+            </p>
+          </div>
+        </div>
+
+        <div class="credit-list" aria-label="Project contributors">
+          <h4>Project contributors</h4>
+          <div class="credit-item">Khalil Asad Mustafa — Frontend structure, UI improvements, accessibility features</div>
+          <div class="credit-item">Yaman Alrifai — Content and resources research</div>
+          <div class="credit-item">Yousef Alqadomi — Resource content and structure</div>
+          <div class="credit-item">Ryan — Technical support</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section class="section section-alt" aria-labelledby="contact-heading" id="contact">
+      <div class="section-narrow">
+        <div class="section-header" style="text-align:center;">
+          <h2 class="section-title" id="contact-heading">Send a Message</h2>
+          <p class="section-subtitle">
+            Have a question or suggestion? Use this form to get in touch.
+            <br><strong>Note: this is a demo form and does not send messages.</strong>
+          </p>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contact-form" novalidate aria-label="Contact form">
+
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Your name</label>
+              <input type="text" id="contact-name" name="name" class="form-input"
+                     placeholder="e.g. Sara Ahmed" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email address</label>
+              <input type="email" id="contact-email" name="email" class="form-input"
+                     placeholder="your@email.com" required autocomplete="email">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea id="contact-message" name="message" class="form-textarea"
+                        placeholder="Write your message here…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+
+            <p id="form-success" class="form-success" role="alert" aria-live="polite">
+              Thank you for your message. This demo form does not send messages yet —
+              but your feedback is appreciated.
+            </p>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-badge">APE</span>
+        <p>Providing accessible, general educational support for parents and caregivers seeking autism-related guidance — free, open, and barrier-free.</p>
+        <p class="footer-email">contact: ape@support.edu</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="resources.html">New Parents</a>
+        <a href="resources.html">Communication</a>
+        <a href="resources.html">Daily Routines</a>
+        <a href="resources.html">School Support</a>
+        <a href="resources.html">Sensory Support</a>
+      </div>
+      <div class="footer-col">
+        <h4>Project</h4>
+        <a href="about.html">About APE</a>
+        <a href="#notice">Responsible Use</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <p style="margin-top:4px;font-size:12px;color:#475569;">
+          Educational project.<br>Not a medical service.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 APE — Accessible Parent Education. All rights reserved.</span>
+      <span class="footer-legal">For general educational support only. Not a diagnostic or therapeutic service.</span>
+    </div>
+  </footer>
+
+  <!-- ── Resource Modal ── -->
+  <div id="resource-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button id="modal-close-btn" class="modal-close-btn" aria-label="Close resource">&#215;</button>
+      <span id="modal-cat-label" class="modal-cat-label"></span>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

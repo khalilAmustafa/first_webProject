@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="APE Parent Tools — preparation checklists, daily routine planner, communication prompts, and a development observation checklist for parents of autistic children.">
+  <link rel="stylesheet" href="styles.css">
+  <title>Parent Tools — APE Accessible Parent Education</title>
+</head>
+<body>
+
+  <div class="disclaimer-bar" role="note">
+    <strong>Educational use only.</strong>
+    This website does not provide diagnosis, treatment, or medical advice.
+    Families should contact qualified professionals for individual concerns.
+  </div>
+
+  <!-- ── Navbar ── -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="navbar-brand" aria-label="APE — Accessible Parent Education home">
+        <span class="logo-badge">APE</span>
+        <span class="logo-text">Accessible Parent Education</span>
+      </a>
+      <ul class="navbar-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="tools.html" class="active">Tools</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="navbar-right">
+        <a href="index.html#notice" class="btn-nav-notice">Important Notice</a>
+        <button class="navbar-hamburger" id="nav-hamburger"
+                aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="navbar-mobile" id="nav-mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="tools.html">Tools</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#notice" class="notice-mobile">Important Notice</a>
+    </nav>
+  </header>
+
+  <!-- ── Accessibility Toolbar ── -->
+  <aside id="a11y-toolbar" aria-label="Accessibility controls">
+    <button id="a11y-font-up"   aria-label="Increase font size">A+</button>
+    <button id="a11y-font-down" aria-label="Decrease font size">A−</button>
+    <button id="a11y-contrast"  aria-label="Toggle high contrast">HC</button>
+    <button id="a11y-motion"    aria-label="Reduce motion">RM</button>
+    <button id="a11y-reset"     aria-label="Reset accessibility settings">↺</button>
+  </aside>
+
+  <main>
+
+    <!-- Page hero -->
+    <div class="page-hero">
+      <h1 class="page-hero-title">Parent Tools</h1>
+      <p class="page-hero-subtitle">
+        Practical, printable-style tools to help you prepare, plan, and communicate.
+        Checklist progress is saved in your browser — no account needed.
+      </p>
+    </div>
+
+    <!-- ── Tools Section ── -->
+    <section class="section section-white" aria-labelledby="tools-heading">
+      <div class="section-wide">
+        <h2 class="section-title" id="tools-heading" style="margin-bottom:32px;">Preparation &amp; Planning Tools</h2>
+
+        <div class="tools-grid">
+
+          <!-- Tool 1: School / Professional Meeting Checklist -->
+          <div class="tool-block" id="school-prep">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/lamp.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Before Speaking with a Teacher or Professional
+              </h3>
+              <p class="tool-block-desc">
+                Use this checklist to prepare before any school meeting, professional consultation,
+                or IEP review. Your progress is saved automatically.
+              </p>
+            </div>
+            <ul class="checklist" id="checklist-school" aria-label="School meeting preparation checklist">
+              <li><input type="checkbox" aria-label="Write down strengths"><span>Write down your child's current strengths and positive behaviours</span></li>
+              <li><input type="checkbox" aria-label="List concerns and questions"><span>List your main concerns or questions before the meeting</span></li>
+              <li><input type="checkbox" aria-label="Bring reports"><span>Bring any previous reports, assessments, or letters</span></li>
+              <li><input type="checkbox" aria-label="Note communication preferences"><span>Note your child's communication preferences and strategies that work</span></li>
+              <li><input type="checkbox" aria-label="Share what works at home"><span>Describe what works well at home that the school could try</span></li>
+              <li><input type="checkbox" aria-label="List sensory needs"><span>List any sensory needs or known triggers to share with the team</span></li>
+              <li><input type="checkbox" aria-label="Ask about autism experience"><span>Ask about the professional's or school's experience supporting autistic children</span></li>
+              <li><input type="checkbox" aria-label="Request written follow-up"><span>Request written notes or a follow-up summary after the meeting</span></li>
+            </ul>
+          </div>
+
+          <!-- Tool 2: General Wellbeing Checklist -->
+          <div class="tool-block">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/hand.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Weekly Caregiver Wellbeing Check
+              </h3>
+              <p class="tool-block-desc">
+                Taking care of yourself matters. Use this checklist to reflect on your own
+                wellbeing each week.
+              </p>
+            </div>
+            <ul class="checklist" id="checklist-wellbeing" aria-label="Caregiver wellbeing checklist">
+              <li><input type="checkbox" aria-label="Had a break"><span>I have had at least one brief break from caregiving this week</span></li>
+              <li><input type="checkbox" aria-label="Slept adequately"><span>I have slept adequately most nights this week</span></li>
+              <li><input type="checkbox" aria-label="Spoken with another adult"><span>I have spoken with a friend, family member, or support person</span></li>
+              <li><input type="checkbox" aria-label="Done something I enjoy"><span>I have done at least one thing I personally enjoy</span></li>
+              <li><input type="checkbox" aria-label="Asked for help"><span>I have asked for help when I needed it, or made a plan to do so</span></li>
+              <li><input type="checkbox" aria-label="Not felt completely alone"><span>I have reminded myself that other parents face similar challenges</span></li>
+            </ul>
+          </div>
+
+          <!-- Tool 3: Daily Routine Planner -->
+          <div class="tool-block" id="routine">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/cloud.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Daily Routine Planner — Sample Template
+              </h3>
+              <p class="tool-block-desc">
+                A sample structured daily schedule for a school-age child. Adapt this to your
+                child's needs and preferences. Consistency helps reduce anxiety and eases transitions.
+              </p>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="routine-table" aria-label="Sample daily routine schedule">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                    <th>Support notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="time-cell">7:00 AM</td><td>Wake up &amp; morning hygiene</td><td>Use a visual step-by-step chart if needed</td></tr>
+                  <tr><td class="time-cell">7:30 AM</td><td>Breakfast</td><td>Consistent foods — avoid sudden menu changes</td></tr>
+                  <tr><td class="time-cell">8:00 AM</td><td>School preparation</td><td>Visual schedule on the door; give 10-minute warning</td></tr>
+                  <tr><td class="time-cell">3:30 PM</td><td>Arrival home + decompression</td><td>Quiet time: 15–20 minutes before placing demands</td></tr>
+                  <tr><td class="time-cell">4:00 PM</td><td>Snack &amp; free-choice activity</td><td>Child-led — preferred activity reduces after-school stress</td></tr>
+                  <tr><td class="time-cell">5:00 PM</td><td>Homework / learning activity</td><td>Short sessions with planned breaks (e.g. 15 min on, 5 min off)</td></tr>
+                  <tr><td class="time-cell">6:00 PM</td><td>Dinner</td><td>Same routine, same seating where possible</td></tr>
+                  <tr><td class="time-cell">7:00 PM</td><td>Bath / hygiene</td><td>Same sequence each night; use picture cues if helpful</td></tr>
+                  <tr><td class="time-cell">7:30 PM</td><td>Wind-down activities</td><td>Calm, low-stimulation: books, quiet play, gentle music</td></tr>
+                  <tr><td class="time-cell">8:00 PM</td><td>Bedtime</td><td>Consistent sleep routine every night</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tool 4: Communication Prompts -->
+          <div class="tool-block">
+            <div class="tool-block-header">
+              <h3 class="tool-block-title">
+                <img src="img/user.png" alt="" style="width:24px;height:24px;display:inline;vertical-align:middle;margin-right:8px;" aria-hidden="true">
+                Communication Support Prompts
+              </h3>
+              <p class="tool-block-desc">
+                Simple language structures to support communication with your child.
+                These can be used verbally or printed as visual cue cards.
+              </p>
+            </div>
+            <div class="prompt-grid" aria-label="Communication support prompts">
+              <div class="prompt-card"><span class="prompt-label">Pointing / Requesting</span>"Show me / Point to ___"</div>
+              <div class="prompt-card"><span class="prompt-label">First-Then Structure</span>"First ___, then ___" (e.g. First shoes, then playground)</div>
+              <div class="prompt-card"><span class="prompt-label">Sentence Starter</span>"I need ___" — a simple phrase to initiate requests</div>
+              <div class="prompt-card"><span class="prompt-label">AAC Key Words</span>"More" / "All done" — high-frequency vocabulary</div>
+              <div class="prompt-card"><span class="prompt-label">Regulation Support</span>"Take a break" — validating the need to step away</div>
+              <div class="prompt-card"><span class="prompt-label">Open Prompt</span>"What do you need?" — allow extra processing time after asking</div>
+              <div class="prompt-card"><span class="prompt-label">Structured Choice</span>"Do you want A or B?" — reduces open-ended demand</div>
+              <div class="prompt-card"><span class="prompt-label">Routine Anchor</span>"Let's check our schedule" — redirects to visual routine</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Development Observation Checklist ── -->
+    <section class="section section-alt" aria-labelledby="obs-heading">
+      <div class="section-wide">
+        <div class="section-header">
+          <h2 class="section-title" id="obs-heading">Development Observation Checklist</h2>
+          <p class="section-subtitle">
+            A reference guide to developmental differences that some parents and caregivers notice.
+            This is an educational reference only — not a diagnostic tool.
+          </p>
+        </div>
+
+        <div class="obs-intro" role="note">
+          <strong>Important:</strong> This checklist is for general educational awareness only.
+          It is <strong>not</strong> a screening tool or diagnostic instrument.
+          Noticing some of these differences does not confirm or rule out autism.
+          If you have concerns about your child's development, please consult a qualified
+          paediatrician or developmental specialist.
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">💬</div>
+            <h3 class="about-card-title">Communication Differences</h3>
+            <p class="about-card-text">
+              Delayed or limited speech development; repetition of words or phrases out of context;
+              difficulty understanding or using figurative language; limited pointing or gesturing;
+              unusual tone or rhythm of speech.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">👥</div>
+            <h3 class="about-card-title">Social Interaction Differences</h3>
+            <p class="about-card-text">
+              Limited or inconsistent eye contact; reduced interest in sharing experiences with others;
+              difficulty understanding social cues; preference for solitary play; challenges with
+              unstructured social situations.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🔁</div>
+            <h3 class="about-card-title">Repetitive Behaviours and Routines</h3>
+            <p class="about-card-text">
+              Repetitive movements (rocking, hand-flapping); strong attachment to specific routines;
+              significant distress when routines change; focused interests with great depth;
+              lining up or organising objects in specific ways.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🌊</div>
+            <h3 class="about-card-title">Sensory Differences</h3>
+            <p class="about-card-text">
+              Unusual reactions to sounds, lights, textures, or temperatures; seeking or avoiding
+              certain physical sensations; sensitivity to food textures or smells; covering ears
+              in everyday environments; seeking deep pressure or movement.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:28px;" role="note">
+          <div class="notice-box">
+            <div class="notice-box-icon" aria-hidden="true">ℹ️</div>
+            <div class="notice-box-title">Next steps if you have concerns</div>
+            <p>
+              If you recognise several of these differences in your child, the most important step
+              is to speak with your child's paediatrician or general practitioner.
+              They can refer you to a developmental specialist or assessment service if appropriate.
+              Early access to support — regardless of a formal diagnosis — can be beneficial.
+            </p>
+            <p>
+              <strong>Do not use this checklist to self-diagnose your child.</strong>
+              Only a qualified professional can make or rule out a diagnosis.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-badge">APE</span>
+        <p>Providing accessible, general educational support for parents and caregivers seeking autism-related guidance — free, open, and barrier-free.</p>
+        <p class="footer-email">contact: ape@support.edu</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <a href="tools.html#school-prep">Meeting Checklist</a>
+        <a href="tools.html#routine">Routine Planner</a>
+        <a href="tools.html">Communication Prompts</a>
+        <a href="tools.html">Observation Guide</a>
+      </div>
+      <div class="footer-col">
+        <h4>Project</h4>
+        <a href="about.html">About APE</a>
+        <a href="index.html#notice">Responsible Use</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <p style="margin-top:4px;font-size:12px;color:#475569;">
+          Educational project.<br>Not a medical service.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 APE — Accessible Parent Education. All rights reserved.</span>
+      <span class="footer-legal">For general educational support only. Not a diagnostic or therapeutic service.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About APE — Accessible Parent Education. Learn about the project's purpose, design goals, accessibility features, and technology choices.">
+  <link rel="stylesheet" href="styles.css">
+  <title>About — APE Accessible Parent Education</title>
+</head>
+<body>
+
+  <div class="disclaimer-bar" role="note">
+    <strong>Educational use only.</strong>
+    This website does not provide diagnosis, treatment, or medical advice.
+    Families should contact qualified professionals for individual concerns.
+  </div>
+
+  <!-- ── Navbar ── -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="navbar-brand" aria-label="APE — Accessible Parent Education home">
+        <span class="logo-badge">APE</span>
+        <span class="logo-text">Accessible Parent Education</span>
+      </a>
+      <ul class="navbar-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="navbar-right">
+        <a href="index.html#notice" class="btn-nav-notice">Important Notice</a>
+        <button class="navbar-hamburger" id="nav-hamburger"
+                aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="navbar-mobile" id="nav-mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="tools.html">Tools</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#notice" class="notice-mobile">Important Notice</a>
+    </nav>
+  </header>
+
+  <!-- ── Accessibility Toolbar ── -->
+  <aside id="a11y-toolbar" aria-label="Accessibility controls">
+    <button id="a11y-font-up"   aria-label="Increase font size">A+</button>
+    <button id="a11y-font-down" aria-label="Decrease font size">A−</button>
+    <button id="a11y-contrast"  aria-label="Toggle high contrast">HC</button>
+    <button id="a11y-motion"    aria-label="Reduce motion">RM</button>
+    <button id="a11y-reset"     aria-label="Reset accessibility settings">↺</button>
+  </aside>
+
+  <main>
+
+    <!-- Page hero -->
+    <div class="page-hero">
+      <h1 class="page-hero-title">About This Portal</h1>
+      <p class="page-hero-subtitle">
+        APE is a public-impact educational project built to demonstrate accessible,
+        responsible, low-barrier web design for caregivers of autistic children.
+      </p>
+    </div>
+
+    <!-- Purpose & Goals -->
+    <section class="section section-white" aria-labelledby="purpose-heading">
+      <div class="section-wide">
+        <div class="section-header">
+          <h2 class="section-title" id="purpose-heading">Project Purpose &amp; Goals</h2>
+          <p class="section-subtitle">
+            What APE is for, what it is not, and the principles behind its design.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🎯</div>
+            <h3 class="about-card-title">Purpose</h3>
+            <p class="about-card-text">
+              To provide freely accessible, responsible educational support for parents
+              and caregivers navigating autism-related guidance — without clinical claims,
+              fake testimonials, or barriers to access.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">📐</div>
+            <h3 class="about-card-title">Design Goals</h3>
+            <p class="about-card-text">
+              Calm, professional visual design using a navy and soft-blue palette.
+              Mobile-first responsive layout. Strong typographic hierarchy. Minimal clutter.
+              Rounded card components with subtle shadows and generous spacing.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">♿</div>
+            <h3 class="about-card-title">Accessibility Goals</h3>
+            <p class="about-card-text">
+              On-page toolbar for font size adjustment, high-contrast mode, and reduced motion.
+              Semantic HTML5 elements. Descriptive ARIA labels throughout. Keyboard navigation.
+              Preferences saved in localStorage without requiring an account or login.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🌍</div>
+            <h3 class="about-card-title">Digital Inclusion</h3>
+            <p class="about-card-text">
+              No account required. No advertisements. No tracking. Works on low-end devices
+              and slow connections. All data stays in the user's browser. No external
+              dependencies beyond a single, optional custom font.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🛡️</div>
+            <h3 class="about-card-title">Content Safety</h3>
+            <p class="about-card-text">
+              No diagnostic claims. No fake therapist profiles or bookings. No fabricated
+              testimonials or statistics. Clear responsible-use notices throughout.
+              Respectful, non-stigmatising language about autism and disability.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🛠️</div>
+            <h3 class="about-card-title">Technology</h3>
+            <p class="about-card-text">
+              Built entirely with vanilla HTML, CSS (custom properties), and JavaScript.
+              No frameworks, no build tools, no backend, no database. Fully deployable
+              as static files. localStorage powers all personalisation features.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessibility Features Detail -->
+    <section class="section section-alt" aria-labelledby="a11y-detail-heading">
+      <div class="section-narrow">
+        <div class="section-header">
+          <h2 class="section-title" id="a11y-detail-heading">Accessibility Features</h2>
+          <p class="section-subtitle">
+            A summary of the accessibility implementations built into this portal.
+          </p>
+        </div>
+
+        <div class="faq-list" role="list">
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Font size controls
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              The accessibility toolbar (right side of every page) includes A+ and A− buttons
+              to increase or decrease the base font size. The setting is saved in localStorage
+              and persists across all pages and sessions.
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              High contrast mode
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              The HC button switches the site to a high-contrast dark theme using CSS custom
+              property overrides on the body element. This benefits users with low vision or
+              light sensitivity, and persists across sessions.
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Reduced motion mode
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              The RM button applies a CSS class that overrides all animation and transition
+              durations to near-zero. This benefits users with vestibular disorders or
+              motion sensitivity. The setting persists across sessions.
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Keyboard navigation
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              All interactive elements (navigation links, buttons, resource cards, checkboxes,
+              form fields) are keyboard accessible. Resource cards respond to Enter and Space keys.
+              The modal can be closed with the Escape key.
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Semantic HTML and ARIA
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              The site uses semantic HTML5 elements: &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;,
+              &lt;section&gt;, &lt;aside&gt;, &lt;footer&gt;, and &lt;article&gt;. ARIA labels,
+              roles, and live regions are used throughout for screen reader compatibility.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public Impact Themes -->
+    <section class="section section-white" aria-labelledby="impact-heading">
+      <div class="section-narrow">
+        <div class="section-header">
+          <h2 class="section-title" id="impact-heading">Public Impact Themes</h2>
+          <p class="section-subtitle">
+            This project demonstrates several digital-public-good design principles relevant
+            to inclusive technology and development practice.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🤝</div>
+            <h3 class="about-card-title">Digital Inclusion</h3>
+            <p class="about-card-text">Designed to work on low-end hardware, slow connections, and across all screen sizes without requiring accounts, software, or registration.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">📚</div>
+            <h3 class="about-card-title">Education Technology</h3>
+            <p class="about-card-text">Structured learning pathways, progress tracking, searchable resource libraries, and guided journey steps demonstrate responsible ed-tech design.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🧩</div>
+            <h3 class="about-card-title">Responsible AI-adjacent Design</h3>
+            <p class="about-card-text">Explicit disclaimers, no fake or AI-generated therapeutic personas, no fabricated data — demonstrates responsible content design in health-adjacent contexts.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">🌱</div>
+            <h3 class="about-card-title">Low-Barrier Access</h3>
+            <p class="about-card-text">No account, no app download, no payment, no cookies beyond localStorage. Immediate access to structured educational content for any caregiver, anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project contributors -->
+    <section class="section section-alt" aria-labelledby="team-heading">
+      <div class="section-narrow">
+        <div class="section-header" style="text-align:center;">
+          <h2 class="section-title" id="team-heading">Project Contributors</h2>
+          <p class="section-subtitle">
+            This portal was developed as an academic project by computer science students
+            at Applied Science University (ASU).
+          </p>
+        </div>
+
+        <div class="tool-block">
+          <div class="checklist" style="gap:0;display:flex;flex-direction:column;">
+            <div style="padding:14px 0;border-bottom:1px solid var(--border);font-size:15px;color:var(--text);">
+              <strong>Khalil Asad Mustafa</strong>
+              <span style="color:var(--muted);display:block;font-size:13px;margin-top:3px;">
+                Frontend structure, UI improvements, accessibility features
+                · <a href="https://www.linkedin.com/in/khalil-mutafa-7722382b0/" target="_blank" rel="noopener">LinkedIn</a>
+              </span>
+            </div>
+            <div style="padding:14px 0;border-bottom:1px solid var(--border);font-size:15px;color:var(--text);">
+              <strong>Yaman Alrifai</strong>
+              <span style="color:var(--muted);display:block;font-size:13px;margin-top:3px;">
+                Content and resource research
+                · <a href="https://www.linkedin.com/in/yaman-alrifai-1698442a7/" target="_blank" rel="noopener">LinkedIn</a>
+              </span>
+            </div>
+            <div style="padding:14px 0;border-bottom:1px solid var(--border);font-size:15px;color:var(--text);">
+              <strong>Yousef Alqadomi</strong>
+              <span style="color:var(--muted);display:block;font-size:13px;margin-top:3px;">
+                Resource content and information architecture
+                · <a href="https://www.linkedin.com/in/yousef-alqadomi-4a20aa211/" target="_blank" rel="noopener">LinkedIn</a>
+              </span>
+            </div>
+            <div style="padding:14px 0;font-size:15px;color:var(--text);">
+              <strong>Ryan Almahrouq</strong>
+              <span style="color:var(--muted);display:block;font-size:13px;margin-top:3px;">
+                Technical support and review
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-badge">APE</span>
+        <p>Providing accessible, general educational support for parents and caregivers seeking autism-related guidance — free, open, and barrier-free.</p>
+        <p class="footer-email">contact: ape@support.edu</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html#purpose-heading">Purpose</a>
+        <a href="about.html#a11y-detail-heading">Accessibility</a>
+        <a href="about.html#impact-heading">Public Impact</a>
+        <a href="about.html#team-heading">Contributors</a>
+      </div>
+      <div class="footer-col">
+        <h4>Project</h4>
+        <a href="index.html#notice">Responsible Use</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <p style="margin-top:4px;font-size:12px;color:#475569;">
+          Educational project.<br>Not a medical service.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 APE — Accessible Parent Education. All rights reserved.</span>
+      <span class="footer-legal">For general educational support only. Not a diagnostic or therapeutic service.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
